@@ -1,1 +1,1 @@
-c
+![](https://github.com/rivkabuskila/oop_Ex3/blob/main/comparison/center.png)c
