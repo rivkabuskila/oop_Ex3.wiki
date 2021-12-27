@@ -23,3 +23,5 @@ In the comparison graph because the functions run in a smaller range than what w
 ![](https://github.com/rivkabuskila/oop_Ex3/blob/main/comparison/10000nodes.png)
 <br />
 ![](https://github.com/rivkabuskila/oop_Ex3/blob/main/comparison/100000nodes.png)
+<br />
+center and save timeout
