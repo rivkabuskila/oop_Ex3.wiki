@@ -1,1 +1,1 @@
-![](https://github.com/rivkabuskila/oop_Ex3/blob/main/try.png)
+![](https://github.com/rivkabuskila/oop_Ex3/blob/main/comparison/short%20path.png)
