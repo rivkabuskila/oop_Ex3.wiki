@@ -5,3 +5,7 @@ example to gragh:
 ![](https://github.com/rivkabuskila/oop_Ex3/blob/main/check2.png)
 <br />
 You can also view the graph in the MyGui class (by inserting the link in main in this class) and see the center of the graph.
+<br />
+![](https://github.com/rivkabuskila/oop_Ex3/blob/main/GUI-gragh.png)
+<br />
+https://github.com/rivkabuskila/oop_Ex3/blob/main/GUI-center.png
