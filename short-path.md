@@ -1,1 +1,1 @@
-![](try.png)path between 0 to 3
+![](https://github.com/rivkabuskila/oop_Ex3/blob/main/try.png)
