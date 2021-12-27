@@ -1,0 +1,1 @@
+![](https://github.com/rivkabuskila/oop_Ex3/blob/main/1000nodes.png)
