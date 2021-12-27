@@ -3,4 +3,5 @@ If you want to display the graph, call the plot_graph function.  <br />
 example to gragh:
 <br />
 ![](https://github.com/rivkabuskila/oop_Ex3/blob/main/check2.png)
+<br />
 You can also view the graph in the MyGui class (by inserting the link in main in this class) and see the center of the graph.
