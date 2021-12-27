@@ -8,4 +8,6 @@ You can also view the graph in the MyGui class (by inserting the link in main in
 <br />
 ![](https://github.com/rivkabuskila/oop_Ex3/blob/main/GUI-gragh.png)
 <br />
+click center
+<br />
 ![](https://github.com/rivkabuskila/oop_Ex3/blob/main/GUI-center.png)
